@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Manual de Usuario – Plataforma Web BINESAI</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- PORTADA -->
+<section class="cover">
+  <div class="brand">
+    <img src="../public/icons/BINESAI Simbolo_2.jpg" alt="Símbolo BINESAI">
+    <span>BINESAI</span>
+  </div>
+  <div class="title">
+    <div class="kicker">Plataforma web · Documentación de entrega</div>
+    <h1>Manual de Usuario</h1>
+    <p>Sitio web de la 8va Bienal Nacional de Escultura<br>San Antonio de Ibarra</p>
+  </div>
+  <table class="meta">
+    <tr><td>Dirección del sitio</td><td><a href="https://www.binesai.com">www.binesai.com</a></td></tr>
+    <tr><td>Versión del documento</td><td>2.0</td></tr>
+    <tr><td>Elaborado por</td><td>Ing. Cristhian Recalde – Desarrollador</td></tr>
+    <tr><td>Entidad receptora</td><td>GAD Parroquial Rural de San Antonio de Ibarra – Comité organizador de la Bienal</td></tr>
+    <tr><td>Tecnología</td><td>Vue 3 · TypeScript · Vite · Tailwind CSS · Alojamiento en Vercel</td></tr>
+  </table>
+</section>
+
+<!-- CONTENIDO -->
+<section class="break">
+  <h2 style="margin-top:0">Contenido</h2>
+  <ol class="toc">
+    <li>1. Introducción y alcance</li>
+    <li>2. Requisitos y acceso al sitio</li>
+    <li>3. Navegación general</li>
+    <li>4. Inicio</li>
+    <li>5. Artistas Participantes</li>
+    <li>6. Ganadores</li>
+    <li>7. Programación</li>
+    <li>8. Curaduría</li>
+    <li>9. Contacto</li>
+    <li>10. Auspiciantes</li>
+    <li>11. Uso desde el celular</li>
+    <li>12. Documentos descargables</li>
+    <li>13. Administración de contenidos</li>
+    <li>14. Medios de acceso administrativo</li>
+    <li>15. Preguntas frecuentes</li>
+    <li>16. Soporte técnico</li>
+  </ol>
+
+  <h2>1. Introducción y alcance</h2>
+  <p>Este manual explica cómo usar el sitio web oficial de la <strong>8va Bienal Nacional de Escultura de San Antonio de Ibarra (BINESAI)</strong>. Está pensado para dos tipos de lectores:</p>
+  <table>
+    <tr><th style="width:28%">Perfil</th><th>Qué encontrará en este manual</th></tr>
+    <tr><td><strong>Visitante</strong><br><span class="muted small">Público, artistas, investigadores, turistas</span></td><td>Secciones 2 a 12: cómo recorrer el sitio, consultar a los artistas y sus obras, ver ganadores, la programación, la curaduría y descargar documentos.</td></tr>
+    <tr><td><strong>Administrador</strong><br><span class="muted small">Funcionario custodio del GAD o técnico designado</span></td><td>Secciones 13 y 14: cómo actualizar contenidos, publicar cambios y qué cuentas dan acceso a la plataforma.</td></tr>
+  </table>
+  <p>El sitio es una <em>aplicación de una sola página</em> (SPA): al pasar de una sección a otra la página no se recarga por completo, por lo que la navegación es rápida incluso con conexiones móviles.</p>
+
+  <h2>2. Requisitos y acceso al sitio</h2>
+  <h3>2.1 Dirección</h3>
+  <p>El sitio se publica en <a href="https://www.binesai.com">www.binesai.com</a>. Basta con escribir esa dirección en la barra del navegador; no requiere registro ni contraseña para los visitantes.</p>
+  <div class="note"><strong>Estado actual del dominio:</strong> el dominio <a href="https://www.binesai.com">www.binesai.com</a> debía renovarse en noviembre de 2025 y el alojamiento cumplió su año de vigencia en mayo de 2026. Al no haberse renovado ninguno de los dos, <strong>la dirección no está disponible actualmente</strong>. Para volver a publicar el sitio, consulte la sección 14.3.</div>
+  <h3>2.2 Navegadores y dispositivos compatibles</h3>
+  <table>
+    <tr><th>Tipo</th><th>Compatibilidad</th></tr>
+    <tr><td>Computadora</td><td>Google Chrome, Mozilla Firefox, Microsoft Edge y Safari en sus versiones actuales.</td></tr>
+    <tr><td>Celular y tableta</td><td>Android (Chrome) e iOS (Safari). El diseño se adapta automáticamente al tamaño de pantalla.</td></tr>
+    <tr><td>Conexión</td><td>Cualquier conexión a internet, incluida 3G/4G. Las imágenes de las obras se cargan a medida que se visualizan.</td></tr>
+  </table>
+</section>
+
+<section class="break">
+  <h2 style="margin-top:0">3. Navegación general</h2>
+  <p>Todas las páginas comparten la misma estructura: una barra superior fija y, en la mayoría de secciones, un pie de página con enlaces y datos de contacto.</p>
+  <h3>3.1 Barra superior</h3>
+  <ul>
+    <li><strong>Botón de menú (☰)</strong>, en la esquina superior izquierda: abre el menú principal a pantalla completa. Al abrirse, el ícono cambia a una <strong>X</strong> que sirve para cerrarlo.</li>
+    <li><strong>Logotipo «BINESAI»</strong>, al centro: lleva siempre de regreso a la página de inicio.</li>
+  </ul>
+  <h3>3.2 Menú principal</h3>
+  <p>Al pulsar ☰ aparecen las siete secciones del sitio. La sección en la que se encuentra se muestra en color rojo y subrayada.</p>
+  <table>
+    <tr><th style="width:34%">Opción del menú</th><th style="width:22%">Dirección</th><th>Para qué sirve</th></tr>
+    <tr><td>Acerca de la 8va Binesai</td><td><code>/</code></td><td>Presentación del evento, objetivos, hitos e impactos.</td></tr>
+    <tr><td>Artistas Participantes</td><td><code>/participantes</code></td><td>Listado de artistas y ficha técnica de cada obra.</td></tr>
+    <tr><td>Ganadores</td><td><code>/ganadores</code></td><td>Premios y menciones de honor.</td></tr>
+    <tr><td>Programación</td><td><code>/programacion</code></td><td>Calendario de actividades.</td></tr>
+    <tr><td>Curaduría</td><td><code>/curaduria</code></td><td>Texto curatorial, ejes y descarga del documento.</td></tr>
+    <tr><td>Contacto</td><td><code>/contacto</code></td><td>Dirección, teléfono y correo de la Bienal.</td></tr>
+    <tr><td>Auspiciantes</td><td><code>/auspiciantes</code></td><td>Organizadores e instituciones que apoyan.</td></tr>
+  </table>
+  <h3>3.3 Pie de página</h3>
+  <p>Incluye una breve descripción de la Bienal, <strong>Enlaces rápidos</strong> (Inicio, Auspiciantes, Programación, Contacto), los datos de <strong>Contacto</strong> (el correo y el teléfono se pueden pulsar para escribir o llamar directamente) y los íconos de <strong>redes sociales</strong>.</p>
+  <div class="note info"><strong>Consejo:</strong> cada sección tiene su propia dirección. Puede copiar la dirección de la barra del navegador (por ejemplo, la ficha de un artista) y compartirla por WhatsApp, correo o redes sociales.</div>
+</section>
+
+<section class="break">
+  <h2 style="margin-top:0">4. Inicio</h2>
+  <p>Es la primera página que ve el visitante. Se recorre desplazándose hacia abajo y contiene, en este orden:</p>
+  <figure class="half">
+    <img src="capturas/inicio.png" alt="Página de inicio">
+    <figcaption>Figura 1. Portada del sitio con el logotipo, las fechas del evento y los organizadores.</figcaption>
+  </figure>
+  <ol>
+    <li><strong>Portada:</strong> logotipo, nombre de la Bienal y fechas del evento (del 03 al 31 de mayo).</li>
+    <li><strong>Organizan:</strong> logotipos del GAD Parroquial de San Antonio, la Alcaldía de Ibarra y el Instituto Superior Tecnológico de Artes Daniel Reyes.</li>
+    <li><strong>Franja de auspiciantes:</strong> los logotipos se desplazan de forma continua.</li>
+    <li><strong>Introducción:</strong> presentación general del evento.</li>
+    <li><strong>Objetivos:</strong> Promover el arte, Preservar la tradición e Innovar y crecer.</li>
+    <li><strong>Hitos del evento:</strong> Concurso Nacional de Escultura, Encuentro nacional de escultura para estudiantes, Mediación cultural, Exposición itinerante del histórico de la Bienal y Rutas y talleres abiertos. La imagen cambia sola cada 5 segundos; también puede pulsar o pasar el cursor sobre cada hito para verlo.</li>
+    <li><strong>Impactos clave:</strong> desarrollo cultural y económico, formación de jóvenes talentos y visibilización internacional.</li>
+    <li><strong>Pie de página</strong> (ver 3.3).</li>
+  </ol>
+
+  <h2>5. Artistas Participantes</h2>
+  <p>Presenta a los <strong>31 artistas</strong> seleccionados, provenientes de 8 provincias (Imbabura, Pichincha, Azuay, Guayas, Tungurahua, Los Ríos, Loja y Cotopaxi).</p>
+  <h3>5.1 Consultar la ficha de un artista</h3>
+  <ol class="steps">
+    <li>Abra el menú y elija <strong>Artistas Participantes</strong>.</li>
+    <li>Ubique al artista en la cuadrícula. Cada tarjeta muestra el nombre y la provincia; al pasar el cursor el nombre se resalta en rojo.</li>
+    <li>Pulse la tarjeta para abrir la ficha del artista.</li>
+    <li>Para regresar al listado pulse <strong>← Volver a la galería</strong>.</li>
+  </ol>
+  <figure class="half">
+    <img src="capturas/participantes.png" alt="Listado de artistas participantes">
+    <figcaption>Figura 2. Listado de artistas participantes.</figcaption>
+  </figure>
+</section>
+
+<section class="break">
+  <h3 style="margin-top:0">5.2 Contenido de la ficha</h3>
+  <p>Cada ficha muestra el nombre y la provincia del artista y, por cada obra presentada:</p>
+  <ul>
+    <li><strong>Galería de fotografías</strong> de la obra (al pasar el cursor la imagen se amplía ligeramente).</li>
+    <li><strong>Título</strong> de la obra.</li>
+    <li><strong>Técnica</strong>, <strong>Soporte</strong>, <strong>Dimensiones</strong> y <strong>Materiales</strong>.</li>
+  </ul>
+  <p>Si un artista aún no tiene obras cargadas aparece el mensaje <em>«Información de la obra estará disponible próximamente»</em>.</p>
+  <figure class="half">
+    <img src="capturas/participante-detalle.png" alt="Ficha de un artista">
+    <figcaption>Figura 3. Ficha de un artista con la galería de su obra.</figcaption>
+  </figure>
+
+  <h2>6. Ganadores</h2>
+  <p>Muestra el resultado del concurso en dos bloques:</p>
+  <ul>
+    <li><strong>Premio Bienal Nacional de Escultura de San Antonio de Ibarra:</strong> tres artistas premiados, identificados con un trofeo.</li>
+    <li><strong>Menciones de honor:</strong> primera, segunda y tercera mención.</li>
+  </ul>
+  <figure class="half">
+    <img src="capturas/ganadores.png" alt="Página de ganadores">
+    <figcaption>Figura 4. Página de ganadores.</figcaption>
+  </figure>
+</section>
+
+<section class="break">
+  <h2 style="margin-top:0">7. Programación</h2>
+  <p>Presenta el <strong>calendario de eventos</strong> en forma de línea de tiempo. Cada actividad muestra fecha, hora, título y descripción. En computadora los eventos se alternan a ambos lados de una línea central; en el celular se muestran en una sola columna.</p>
+  <figure class="half">
+    <img src="capturas/programacion.png" alt="Programación">
+    <figcaption>Figura 5. Calendario de eventos.</figcaption>
+  </figure>
+
+  <h2>8. Curaduría</h2>
+  <p>Presenta la propuesta curatorial <em>«Bajo la sombra de tus alas – El devenir de la escultura»</em>:</p>
+  <ul>
+    <li>Botón <strong>Descargar Curaduría</strong>: descarga el documento curatorial completo en PDF.</li>
+    <li>Texto curatorial introductorio.</li>
+    <li><strong>Disposición orgánica:</strong> los tres ejes de la muestra (Materialidades tradicionales, contemporáneas y lúdicas).</li>
+    <li>Datos del curador, Hernán Pacurucu C.</li>
+  </ul>
+  <figure class="half">
+    <img src="capturas/curaduria.png" alt="Curaduría">
+    <figcaption>Figura 6. Sección de curaduría con el botón de descarga.</figcaption>
+  </figure>
+</section>
+
+<section class="break">
+  <h2 style="margin-top:0">9. Contacto</h2>
+  <p>Reúne los datos para comunicarse con la organización: <strong>Dirección</strong> (San Antonio de Ibarra, Imbabura, Ecuador), <strong>Teléfono</strong> y <strong>Correo electrónico</strong> (info@binesai.com), junto con una galería de imágenes del evento.</p>
+  <figure class="half">
+    <img src="capturas/contacto.png" alt="Contacto">
+    <figcaption>Figura 7. Datos de contacto.</figcaption>
+  </figure>
+
+  <h2>10. Auspiciantes</h2>
+  <p>Se divide en dos bloques:</p>
+  <ul>
+    <li><strong>Organizadores:</strong> GAD San Antonio, Alcaldía de Ibarra e Instituto Daniel Reyes, con una breve descripción de cada uno.</li>
+    <li><strong>Auspiciantes:</strong> logotipos de las instituciones que apoyan la Bienal (Prefectura de Imbabura, Centro Cultural Metropolitano, Bienal de Cuenca, Universidad Técnica del Norte, Universidad de las Américas, entre otras).</li>
+  </ul>
+  <figure class="half">
+    <img src="capturas/auspiciantes.png" alt="Auspiciantes">
+    <figcaption>Figura 8. Organizadores y auspiciantes.</figcaption>
+  </figure>
+</section>
+
+<section class="break">
+  <h2 style="margin-top:0">11. Uso desde el celular</h2>
+  <figure class="phone" style="float:right; width:40%; margin:0 0 10px 16px;">
+    <img src="capturas/inicio-movil.png" alt="Vista móvil" style="width:100%">
+    <figcaption>Figura 9. Inicio en un celular.</figcaption>
+  </figure>
+  <ul>
+    <li>El contenido se reorganiza en una sola columna y los textos se ajustan al ancho de la pantalla.</li>
+    <li>El menú ☰ ocupa toda la pantalla y cada opción tiene un tamaño cómodo para tocarla con el dedo.</li>
+    <li>Las animaciones de aparición se desactivan en pantallas pequeñas para que el sitio cargue más rápido.</li>
+    <li>El teléfono y el correo del pie de página abren directamente la aplicación de llamadas o de correo.</li>
+    <li>Los documentos PDF se abren con el visor del teléfono y pueden guardarse en el dispositivo.</li>
+  </ul>
+  <div style="clear:both"></div>
+
+  <h2>12. Documentos descargables</h2>
+  <table>
+    <tr><th>Documento</th><th>Dónde se descarga</th><th>Archivo en el proyecto</th></tr>
+    <tr><td>Curaduría 8va BINESAI</td><td>Curaduría → «Descargar Curaduría»</td><td><code>public/docs/Curaduria_8 BINESAI.pdf</code></td></tr>
+    <tr><td>Bases del concurso</td><td>Formulario de inscripción (convocatoria cerrada)</td><td><code>public/docs/Bases Concurso 8va BINESAI.pdf</code></td></tr>
+    <tr><td>Dossier BINESAI</td><td>Archivo disponible en el proyecto (no enlazado en el menú actual)</td><td><code>public/docs/Dossier_BINESAI.pdf</code></td></tr>
+  </table>
+</section>
+
+<section class="break">
+  <h2 style="margin-top:0">13. Administración de contenidos</h2>
+  <p>El sitio no utiliza una base de datos ni un panel de edición: los contenidos están en archivos del código fuente y se publican mediante Vercel. Esto elimina costos de servidor y reduce los riesgos de seguridad, pero <strong>cualquier cambio de contenido debe hacerlo una persona con conocimientos básicos de desarrollo web</strong>.</p>
+  <h3>13.1 Dónde se edita cada contenido</h3>
+  <table>
+    <tr><th style="width:32%">Contenido</th><th>Archivo</th></tr>
+    <tr><td>Artistas y obras</td><td><code>src/data/participantes.ts</code></td></tr>
+    <tr><td>Ganadores y menciones</td><td><code>src/views/Ganadores.vue</code></td></tr>
+    <tr><td>Calendario de eventos</td><td><code>src/components/main/programacion/calendar.vue</code></td></tr>
+    <tr><td>Texto y ejes curatoriales</td><td><code>src/views/Curaduria.vue</code></td></tr>
+    <tr><td>Organizadores y auspiciantes</td><td><code>src/views/Auspiciantes.vue</code> y <code>src/components/main/hero/sponsors.vue</code></td></tr>
+    <tr><td>Hitos e impactos del inicio</td><td><code>src/components/main/intro/hitos.vue</code> y <code>impactos.vue</code></td></tr>
+    <tr><td>Opciones del menú</td><td><code>src/components/structure/navbar.vue</code></td></tr>
+    <tr><td>Contacto y redes sociales</td><td><code>src/components/structure/footer.vue</code> y <code>src/components/main/contacto/contactform.vue</code></td></tr>
+    <tr><td>Imágenes y documentos PDF</td><td>Carpetas <code>public/imgs</code>, <code>public/icons</code> y <code>public/docs</code></td></tr>
+  </table>
+  <h3>13.2 Ejemplo: agregar un artista</h3>
+  <ol class="steps">
+    <li>Copie las fotografías de la obra en <code>public/imgs/</code> (formato JPG o WEBP, idealmente menos de 500 KB cada una).</li>
+    <li>Abra <code>src/data/participantes.ts</code> y agregue un registro con <code>id</code> (número siguiente), <code>nombre</code>, <code>provincia</code> y la lista <code>obras</code> (título, técnica, soporte, dimensiones, materiales e imágenes).</li>
+    <li>Pruebe el cambio en su equipo con <code>npm install</code> y <code>npm run dev</code>, y revise la ficha en el navegador.</li>
+    <li>Publique el cambio (13.3).</li>
+  </ol>
+  <h3>13.3 Publicar cambios</h3>
+  <ol class="steps">
+    <li>Guarde los cambios en el repositorio Git y súbalos a la rama <code>main</code>.</li>
+    <li>Vercel detecta el cambio, compila el sitio (<code>npm run build</code>) y lo publica en uno o dos minutos.</li>
+    <li>Verifique el resultado en el panel de Vercel (pestaña <em>Deployments</em>) y en el sitio publicado.</li>
+    <li>Si algo falla, en <em>Deployments</em> puede volver a publicar la versión anterior con <em>Promote to Production</em>.</li>
+  </ol>
+</section>
+
+<section class="break">
+  <h2 style="margin-top:0">14. Medios de acceso administrativo</h2>
+  <p>La plataforma se administra a través de tres servicios. Las credenciales se entregan por separado, en sobre cerrado o documento cifrado, al Funcionario Custodio; <strong>este manual no contiene contraseñas</strong>.</p>
+  <table>
+    <tr><th style="width:20%">Servicio</th><th style="width:30%">Uso</th><th>Qué se puede hacer</th></tr>
+    <tr><td><strong>Vercel</strong></td><td>Alojamiento (hosting) del sitio</td><td>Ver despliegues, volver a versiones anteriores, configurar el dominio, revisar el estado del servicio.</td></tr>
+    <tr><td><strong>Repositorio Git</strong></td><td>Código fuente e historial de cambios</td><td>Editar contenidos, revisar quién cambió qué y cuándo, entregar el proyecto a otro proveedor.</td></tr>
+    <tr><td><strong>Namecheap</strong></td><td>Registro del dominio binesai.com</td><td>Renovar el dominio, administrar los registros DNS que apuntan a Vercel.</td></tr>
+  </table>
+  <h3>14.1 Funcionalidades que se pueden verificar</h3>
+  <table>
+    <tr><th>Funcionalidad</th><th>Cómo verificarla</th></tr>
+    <tr><td>Navegación entre las siete secciones</td><td>Abrir el menú ☰ y recorrer cada opción.</td></tr>
+    <tr><td>Catálogo de 31 artistas con ficha técnica</td><td>Artistas Participantes → pulsar cualquier tarjeta.</td></tr>
+    <tr><td>Publicación de ganadores</td><td>Menú → Ganadores.</td></tr>
+    <tr><td>Descarga de documentos</td><td>Curaduría → Descargar Curaduría.</td></tr>
+    <tr><td>Diseño adaptable</td><td>Abrir el sitio en un celular o reducir el ancho de la ventana.</td></tr>
+    <tr><td>Despliegue automático</td><td>Panel de Vercel → Deployments (historial de publicaciones).</td></tr>
+  </table>
+  <h3>14.2 Buenas prácticas de seguridad</h3>
+  <ul>
+    <li>Cambie todas las contraseñas inmediatamente después de recibirlas (mínimo 12 caracteres, con letras, números y símbolos).</li>
+    <li>Active la verificación en dos pasos en Vercel, en el repositorio y en Namecheap.</li>
+    <li>No comparta credenciales por WhatsApp ni por correo sin cifrar.</li>
+    <li>Use una cuenta institucional (no personal) como propietaria de los servicios.</li>
+  </ul>
+  <h3>14.3 Volver a publicar el sitio</h3>
+  <p>Como el dominio y el alojamiento no fueron renovados, para reactivar <a href="https://www.binesai.com">www.binesai.com</a> se debe:</p>
+  <ol class="steps">
+    <li>Renovar o volver a registrar el dominio <strong>binesai.com</strong> en Namecheap (si el dominio fue liberado, verificar primero su disponibilidad).</li>
+    <li>Contratar un nuevo período de alojamiento y soporte, en Vercel o en otro proveedor compatible con sitios estáticos.</li>
+    <li>Apuntar los registros DNS del dominio al alojamiento y comprobar que el sitio carga con candado de seguridad (HTTPS).</li>
+  </ol>
+</section>
+
+<section class="break">
+  <h2 style="margin-top:0">15. Preguntas frecuentes</h2>
+  <table>
+    <tr><th style="width:38%">Problema</th><th>Solución</th></tr>
+    <tr><td>El sitio no carga en www.binesai.com</td><td>El dominio y el alojamiento están vencidos. Ver la sección 14.3.</td></tr>
+    <tr><td>Veo una versión antigua después de un cambio</td><td>Recargue la página sin caché (Ctrl + Shift + R en Windows, Cmd + Shift + R en Mac) o abra una ventana privada.</td></tr>
+    <tr><td>Las imágenes de una obra tardan en aparecer</td><td>Las fotografías se cargan a medida que se desplaza; con conexiones lentas espere unos segundos.</td></tr>
+    <tr><td>El PDF no se descarga</td><td>Revise si el navegador bloqueó la descarga o si abrió el archivo en otra pestaña.</td></tr>
+    <tr><td>Un artista aparece sin obras</td><td>Su información aún no fue cargada en <code>src/data/participantes.ts</code>.</td></tr>
+    <tr><td>Se publicó un error en el sitio</td><td>En Vercel → Deployments, vuelva a la última versión correcta (<em>Promote to Production</em>).</td></tr>
+  </table>
+
+  <h2>16. Soporte técnico</h2>
+  <p>El soporte técnico posterior a la entrega se prestó durante el período de alojamiento contratado (mayo de 2025 a mayo de 2026). Ese período <strong>terminó y no fue renovado</strong>, por lo que actualmente no hay un servicio de soporte vigente. Para contratar un nuevo período, comuníquese con el desarrollador:</p>
+  <table>
+    <tr><td style="width:30%">Desarrollador</td><td>Ing. Cristhian Recalde</td></tr>
+    <tr><td>Sitio del proyecto</td><td><a href="https://www.binesai.com">www.binesai.com</a></td></tr>
+  </table>
+  <p class="muted small">Documentos relacionados: Informe Técnico Integral y Acta de Entrega-Recepción Definitiva; Certificado de Capacitación; Constancia de Alojamiento Web y Soporte Técnico.</p>
+</section>
+
+</body>
+</html>

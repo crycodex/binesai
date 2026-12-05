@@ -1,0 +1,57 @@
+@page { size: A4; margin: 18mm 18mm 20mm; }
+* { box-sizing: border-box; }
+body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #1E1E1E; font-size: 10.5pt; line-height: 1.55; margin: 0; background: #fff; }
+h1, h2, h3, h4 { line-height: 1.25; margin: 0; }
+h1 { font-size: 24pt; font-weight: 600; }
+h2 { font-size: 15pt; font-weight: 600; color: #9B1C1F; margin: 26px 0 10px; padding-bottom: 6px; border-bottom: 1px solid #e6e6e6; break-after: avoid; }
+h3 { font-size: 11.5pt; font-weight: 600; margin: 18px 0 6px; break-after: avoid; }
+p { margin: 0 0 9px; }
+ul, ol { margin: 0 0 10px; padding-left: 20px; }
+li { margin-bottom: 4px; }
+a { color: #9B1C1F; text-decoration: none; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: 9.5pt; break-inside: avoid; }
+th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: #f6f3f3; font-weight: 600; }
+code { font-family: Menlo, Consolas, monospace; font-size: 9pt; background: #f4f4f4; padding: 1px 4px; border-radius: 3px; }
+.muted { color: #666; }
+.small { font-size: 9pt; }
+.break { break-before: page; }
+.nobreak { break-inside: avoid; }
+
+/* Portada */
+.cover { height: 255mm; display: flex; flex-direction: column; justify-content: space-between; }
+.cover .brand { display: flex; align-items: center; gap: 14px; }
+.cover .brand img { height: 64px; }
+.cover .brand span { letter-spacing: .25em; font-size: 13pt; }
+.cover .title { border-left: 6px solid #9B1C1F; padding-left: 18px; }
+.cover .title .kicker { text-transform: uppercase; letter-spacing: .15em; font-size: 9.5pt; color: #9B1C1F; margin-bottom: 8px; }
+.cover .title h1 { font-size: 30pt; }
+.cover .title p { font-size: 12pt; color: #555; margin-top: 10px; }
+.meta { width: auto; font-size: 9.5pt; }
+.meta td { border: none; padding: 3px 14px 3px 0; }
+.meta td:first-child { color: #777; }
+
+/* Figuras */
+figure { margin: 10px 0 16px; break-inside: avoid; }
+figure img { width: 100%; border: 1px solid #e3e3e3; border-radius: 6px; display: block; }
+figure.half img { width: 62%; margin: 0 auto; }
+figure.phone img { width: 38%; margin: 0 auto; }
+figcaption { font-size: 8.5pt; color: #777; margin-top: 5px; text-align: center; }
+
+/* Avisos */
+.note { border-left: 4px solid #9B1C1F; background: #fbf5f5; padding: 9px 12px; margin: 10px 0 14px; font-size: 9.5pt; break-inside: avoid; }
+.note.info { border-color: #555; background: #f5f5f5; }
+.badge { display: inline-block; font-size: 8.5pt; font-weight: 700; letter-spacing: .08em; padding: 3px 9px; border-radius: 4px; text-transform: uppercase; }
+.badge.red { background: #9B1C1F; color: #fff; }
+.badge.grey { background: #e9e9e9; color: #333; }
+
+.steps { counter-reset: s; list-style: none; padding-left: 0; }
+.steps li { counter-increment: s; position: relative; padding-left: 30px; margin-bottom: 7px; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%; background: #9B1C1F; color: #fff; font-size: 8.5pt; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+
+.toc { list-style: none; padding: 0; columns: 2; column-gap: 30px; }
+.toc li { margin-bottom: 5px; }
+
+.firmas { display: flex; gap: 40px; margin-top: 50px; break-inside: avoid; }
+.firmas > div { flex: 1; text-align: center; font-size: 9.5pt; }
+.firmas .linea { border-top: 1px solid #1E1E1E; margin-bottom: 6px; padding-top: 6px; }
